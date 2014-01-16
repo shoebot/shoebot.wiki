@@ -11,7 +11,9 @@ This is the easiest way to get started.
 
 
 Install dependencies
+
     $ cd setup
+
     $ ./install_dependencies.sh
 
 Create a virtualenv called shoebot in ~/.virtualenvs
