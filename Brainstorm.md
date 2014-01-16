@@ -1,5 +1,3 @@
-# Brainstorm
-
 Ideas for future shoebot syntax, features.
 
 ## Shoebot syntax
