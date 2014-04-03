@@ -1,5 +1,8 @@
+## Guides and notes
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
 
+## Hacks and advanced tricks
+* Using Shoebot as a [Python module](https://github.com/shoebot/shoebot/wiki/PythonModule)
 * Install notes for [Mac OSX](https://github.com/shoebot/shoebot/wiki/OSXInstall)
 * [Running Shoebot in a virtualenv](https://github.com/shoebot/shoebot/wiki/Virtualenv)
 * Using the [Shoebox](https://github.com/shoebot/shoebot/wiki/Shoebox) all-in-one Virtual Machine
