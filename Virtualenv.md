@@ -1,60 +1,50 @@
-# Running Shoebot in a virtualenv
+## Running Shoebot in a virtualenv
 
 Virtualenv lets you isolate python libraries from the global python installation and other python libraries.
 
 If you want to develop with or on shoebot virtualenv and pip are a great way of doing it.
 
 
-# Setup with virtualenvwrapper and provided scripts.
+## Setup with virtualenvwrapper
 
-This is the easiest way to get started.
-
-
-Install dependencies
+This is the easiest way to get started. First, install the necessary dependencies.
 
     $ cd setup
-
     $ ./install_dependencies.sh
 
-Create a virtualenv called shoebot in ~/.virtualenvs
+Create a virtualenv called shoebot in `~/.virtualenvs`.
 
     $ mkvirtualenv shoebot
 
-
-Link in Gtk and install shoebot in the virtualenv:
+Link in the GTK library and install Shoebot in the virtualenv:
 
     $ ./setup_virtualenv.sh shoebot
 
-To use shoebot in the virtualenv
+All done -- now, to use shoebot in the virtualenv, just type
 
     $ workon shoebot
 
+# Manual Setup without virtualenvwrapper)
 
+Before you start, you need to install the system dependencies (GTK in particular) -- see the README for more information.
 
-# Manual Setup with virtualenv (no virtualenvwrapper)
-
-Before you start you need to install the system dependencies (Gtk etc) - see the README for more information.
-
-
-To install a virtualenv environment
+Install a virtualenv environment:
 
     $ virtualenv shoebot-env
 
-Activate the virtualenv
+Activate the virtualenv:
 
-    $ . shoebot-env/bin/activate
+    $ source shoebot-env/bin/activate
 
-Your prompt will then change
+Your prompt will then change.
 
     (shoebot-env) $
 
-### Global Requirments
+### Global Requirements
 
-PyGtk doesn't support installation in a virtualenv and will need to be
-installed using your usual package manager.
+PyGTK doesn't support installation in a virtualenv and will need to be installed using your usual package manager.
 
-Once PyGtk is installed, symlinks to its libraries need to be created -
-in Ubuntu 12.10 run the following command in the virtualenv:
+Once PyGTK is installed, symlinks to its libraries need to be created -- in Ubuntu 12.10 run the following command in the virtualenv:
 
     (shoebot-env) $ ln -sf /usr/lib/python2.7/dist-packages/{glib,gobject,cairo,gtk-2.0,pygtk.py,pygtk.pth} $VIRTUAL_ENV/lib/python2.7/site-packages
 
@@ -62,7 +52,7 @@ Install the Shoebot requirements:
 
     (shoebot-env) $ pip install -r requirements.txt
 
-Install Shoebot in virtualenv:
+And now install Shoebot in your virtualenv:
 
     (shoebot-env) $ cd ..
     (shoebot-env) $ python setup.py
