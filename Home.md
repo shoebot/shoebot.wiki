@@ -1,4 +1,5 @@
 ## Guides and notes
+* [Coding style](https://github.com/shoebot/shoebot/wiki/CodingStyle) suggestions
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
 
 ## Hacks and advanced tricks
