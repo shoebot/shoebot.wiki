@@ -11,7 +11,3 @@ It is the easiest way to get non-GNU/Linux systems running Shoebot. Even for GNU
 First, [Download VirtualBox](https://virtualbox.org/wiki/Downloads).
 
 Download the [Shoebox appliance file](https://mega.co.nz/#!B15lxKAZ!xLqAvVzIVV6BvBmBHZhlDJGkxHLx5yhfYC_z246Fy94), import it into VirtualBox through _File > Import Appliance_, and launch your new Shoebox.
-
-
-
-TODO: Download, start it, how to use
