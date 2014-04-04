@@ -58,8 +58,11 @@ EOF  bye  exit  quit
 
 ## What breaks
 
-Probably a lot of things !  - At the moment, it can break 'super', you can get round this by using
+Probably a lot of things !
+
+* super, you can get round this by using
 ```super(self.__class__, self)...``` instead of using the normal syntax.
 
-This will be fixed before the branch is integrated.
+* Non 'dynamic' scripts - (scripts without a 'draw')
+These cause issues with the GUI anyway (bug #1) + a different graphics pipeline could help.
 
