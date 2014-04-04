@@ -22,7 +22,7 @@ Enter ```help``` to see the commands, it's mostly useful for IDEs, not humans at
 
 ## Handling errors
 
-If the code edited code contains errors, then the editor will try and rollback to the last known good state and code.
+If the code edited code contains errors, then the shoebot will try and rollback to the last known good state and code.
 
 
 
