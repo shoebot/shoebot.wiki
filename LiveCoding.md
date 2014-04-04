@@ -1,30 +1,60 @@
 The cmdline_reload branch implements experimental livecoding support.
 
 
-## How it works
+## IDE <--> Shoebot comms
 
-The IDE (Gedit usually) starts shoebot with the -l or --shell parameter - this starts shoebot with a shell so the IDE can send it commands.
+Shoebot has a commandline shell, the editor starts shoebot in this mode.
 
-When the text is edited, the IDE sends
-
-```load_base64 code```
-
-Where code is the current source code base64 encoded.
+When code is edited, the IDE enters ```load_base64 %code``` into the shell.
 
 
-You can try the shell, by running shoebot with -l
+## Livecoding lifecycle
 
-```sbot -w examples\animation\Hypnoval.py -l```
-
-Enter ```help``` to see the commands, it's mostly useful for IDEs, not humans at the moment.
+Code can be 'known_good' or 'tenuous'.   This is managed by the LiveExecution class.
 
 
+### known_good
 
-## Handling errors
+If an exception occurs, then it will be thrown as normal.
 
-If the code edited code contains errors, then the shoebot will try and rollback to the last known good state and code.
+When shoebot starts, code is assumed 'known_good'.
 
 
+### Tenuous code
+
+Edited code is received, and is assumed tenuous.
+
+A snapshot of the current namespace is taken.
+
+The tenuous code is executed
+
+If no exceptions occur then it is promoted to 'known_good'.
+
+If exceptions occur then the namespace is reverted and the tenuous code discarded.
+
+
+
+# In Detail
+
+Shoebot is started with -l to activate the shell.
+
+For debugging purposes you can open this too
+```sbot -w examples/animation/hynoval.bot -l```
+
+```
+Experimental Feature - for ide integration.
+(bot) help
+
+Documented commands (type help <topic>):
+========================================
+help  load_base64  restart  rewind  speed  title
+
+Undocumented commands:
+======================
+EOF  bye  exit  quit
+
+(bot) 
+```
 
 ## What breaks
 
@@ -32,6 +62,4 @@ Probably a lot of things !  - At the moment, it can break 'super', you can get r
 ```super(self.__class__, self)...``` instead of using the normal syntax.
 
 This will be fixed before the branch is integrated.
-
-
 
