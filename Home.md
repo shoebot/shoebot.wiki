@@ -4,6 +4,7 @@
 
 ## Hacks and advanced tricks
 * Using Shoebot as a [Python module](https://github.com/shoebot/shoebot/wiki/PythonModule)
+* Render SVG in in your django site [Shoebot Django](https://github.com/stuaxo/shoebot-django)
 * Try out the [experimental livecoding branch](https://github.com/shoebot/shoebot/wiki/LiveCoding)
 * Build and hack on the [documentation](https://github.com/shoebot/shoebot/wiki/Sphinx)
 * Install notes for [Mac OSX](https://github.com/shoebot/shoebot/wiki/OSXInstall)
