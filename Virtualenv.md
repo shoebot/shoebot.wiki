@@ -45,12 +45,3 @@ cd ..
 python setup.py install
 ```
 
-
-
-### Global Requirements
-
-PyGTK doesn't support installation in a virtualenv and will need to be installed using your usual package manager.
-
-Once PyGTK is installed, symlinks to its libraries need to be created -- in Ubuntu 12.10 run the following command in the virtualenv:
-
-    (shoebot-env) $ ln -sf /usr/lib/python2.7/dist-packages/{glib,gobject,cairo,gtk-2.0,pygtk.py,pygtk.pth} $VIRTUAL_ENV/lib/python2.7/site-packages
