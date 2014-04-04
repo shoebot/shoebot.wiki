@@ -10,12 +10,12 @@ Using [virtualenvwrapper](https://pypi.python.org/pypi/virtualenvwrapper) is the
 # Install Shoebot dependencies if you haven't already
 cd install
 ./install_dependencies.sh
-# Create a virtualenv called shoebot
-mkvirtualenv shoebot
+# Create a new virtualenv
+mkvirtualenv shoebot-env
 # Link in the GTK library and install Shoebot in the virtualenv
-./setup_virtualenv.sh shoebot
+./setup_virtualenv.sh shoebot-env
 # All done -- now, switch to the new virtualenv
-workon shoebot
+workon shoebot-env
 ```
 
 ### Manual Setup without virtualenvwrapper
@@ -27,21 +27,11 @@ Before you start, you need to install the system dependencies (GTK in particular
 virtualenv shoebot-env
 # activate it
 source shoebot-env/bin/activate
+# Link in the GTK library and install Shoebot in the virtualenv
+./setup_virtualenv.sh shoebot-env
 ```
 
 Note how your prompt changes to indicate you're in your new environment.
 
     (shoebot-env) $
-
-### Post-setup
-
-Now, all you need is to install the necessary packages into the new environment. After activating it, use pip to take care of everything.
-
-```bash
-# get all packages
-pip install -r requirements.txt
-# now install Shoebot
-cd ..
-python setup.py install
-```
 
