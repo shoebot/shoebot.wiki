@@ -1,3 +1,9 @@
+Note - these instructions are out of date, shoebot needs Python 2.7.x it is advisable to use homebrew for this.
+
+
+
+### Old Instructions
+
 You will need MacPorts (http://www.macports.org) and Python 2.5.
 
 ```
