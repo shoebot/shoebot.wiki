@@ -1,37 +1,37 @@
-This is a spec pasted from [this issue](https://github.com/shoebot/shoebot/issues/72). It's a set of notes about the design of a livecoding feature, and pointers to try it out on your system.
+The cmdline_reload branch implements experimental livecoding support.
 
-There's a proof of concept branch `cmdline_reload` already, however to get this in some refactoring should be done to make this clean.
 
-The communication between the IDE (gedit right now) and shoebot is through a pipe + a simple shell, started with -l.
+## How it works
 
-Some shell commands need to be added:
-* Shell commands for fullscreen and show/hide vars need adding.
-* Main loop needs to be refactored to use events - the shell can just send events to it.
+The IDE (Gedit usually) starts shoebot with the -l or --shell parameter - this starts shoebot with a shell so the IDE can send it commands.
 
-Example events:
+When the text is edited, the IDE sends
 
-* run_frame(when=now)  - start running frame (just runs state) -- returns immediately while bot runs.
-* render_current_state(output=default_output) -- start rendering the current state (this might still be being run) - returns immediately, while it renders.
+```load_base64 code```
 
-Things this should fix: 
-* Bug #1
-* non-dynamic bots (without draw) that have vars can just trigger a run_frame, followed by a render.
+Where code is the current source code base64 encoded.
 
-Rendering will need to be refactored to use this too:
 
-* A renderer will - get the current state, (possibly a list of drawing commands, not the closure based queue of current)
-* The renderer will then render all the states from the beginning until the end, if the frame is still running it will wait to receive new commands.
+You can try the shell, by running shoebot with -l
 
-Needs prototyping with unit tests :)
+```sbot -w examples\animation\Hypnoval.py -l```
+
+Enter ```help``` to see the commands, it's mostly useful for IDEs, not humans at the moment.
 
 
 
-Livecoding would work something like:
+## Handling errors
 
-    shell gets command with new code
-    event to try_code is sent with the code
-    existing state is saved
-    attempts to run the new code + render
-    if successful then the new state is current
-    unsuccessful old state is restored
+If the code edited code contains errors, then the editor will try and rollback to the last known good state and code.
+
+
+
+## What breaks
+
+Probably a lot of things !  - At the moment, it can break 'super', you can get round this by using
+```super(self.__class__, self)...``` instead of using the normal syntax.
+
+This will be fixed before the branch is integrated.
+
+
 
