@@ -13,7 +13,7 @@ When code is edited, the IDE enters ```load_base64 %code``` into the shell.
 Code can be 'known_good' or 'tenuous'.   This is managed by the LiveExecution class.
 
 
-### known_good
+### Known Good code
 
 If an exception occurs, then it will be thrown as normal.
 
