@@ -1,5 +1,12 @@
 Create bots, and tell us about them !
 
+## Documentation
+Dive into the docs.
+
+## Integrate shoebot with other software.
+We have the puredata socket example, tell us if you get shoebot working with other software.
+
+
 ## Run shoebot on other platforms
 ### OSX
 Our mac instructions are out out of date, we know it DID work on OSX, they need to be updated for homebrew.
