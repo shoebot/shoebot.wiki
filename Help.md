@@ -1,4 +1,5 @@
 # We need you ...
+There are many ways you can help, here are some starting points..
 
 ## Create Bots
 Create bots, and tell us, and we will try and include them.
