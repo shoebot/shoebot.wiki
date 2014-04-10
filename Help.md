@@ -9,10 +9,10 @@ Dive into the docs and add missing pieces.
 Check out the ```README``` in ```doc``` to get started.
 
 ## Browse Issues tagged 'help out'
-* [Help Out](https://github.com/shoebot/shoebot/issues?labels=help+out&page=2&state=open)
-Most of these don't need a deep knowledge of shoebot.
+* [Issues tagged Help Out](https://github.com/shoebot/shoebot/issues?labels=help+out&page=2&state=open)
+Most of these don't need a deep knowledge of shoebot, and there is a fairy good variety.
 
-Testing..
+## Testing..
 * [Move tests in BaseColor to proper unit tests](https://github.com/shoebot/shoebot/issues/81)
 
 ## Integrate shoebot with other software.
