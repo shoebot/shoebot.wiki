@@ -39,5 +39,9 @@ Shoebot has been used on windows but not for a few years, we'd like to know if i
 * [Update windows instructions #85](https://github.com/shoebot/shoebot/issues/85)
   These need updating with python 2.7
 
+### Debian/Ubuntu
+We run here, of course ... packaging would be extra nice though.
+( [Package for Debian/Ubuntu #86](https://github.com/shoebot/shoebot/issues/86)
+
 
 If you have any questions, then join our low traffic mailing list and ask :)
