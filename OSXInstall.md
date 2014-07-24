@@ -1,16 +1,59 @@
-Note - these instructions are out of date, shoebot needs Python 2.7.x it is advisable to use homebrew for this.
+# macports
+_We recommend homebrew, since changes are more localised, if you know what you are doing, carry on._
+
+Instructions last tested on Mavericks.
 
 
 
-### Old Instructions
 
-You will need MacPorts (http://www.macports.org) and Python 2.5.
+You will need MacPorts (http://www.macports.org).
+
+
+
+### Install and use python2.7 + pip from macports
+```
+sudo port selfupdate
+
+sudo port install python27
+sudo port select --set python python27
+
+sudo port install py27-pip
+sudo port install py27-virtualenv
+
+sudo port select --set pip pip27
+sudo port select --set virtualenv virtualenv27
+```
+
+
+### Install virtualenvwrapper
+```
+sudo port install virtualenvwrapper
+echo source /opt/local/Library/Frameworks/Python.framework/Versions/Current/bin/virtualenvwrapper.sh >> ~/.bash_profile
+
+source /opt/local/Library/Frameworks/Python.framework/Versions/Current/bin/virtualenvwrapper.sh
+```
+
+Make a temporary directory to download all source files into, and then get the source itself.
 
 ```
-sudo port install py25-numpy -atlas
-sudo port install pango +quartz
-sudo port install librsvg py25-pil py25-cairo py25-gtk
+mkdir ~/src
+cd ~/src
+git clone git@github.com:shoebot/shoebot.git
 ```
+
+### Create virtualenv
+```
+mkvirtualenv --system-site-packages shoebot-env
+````
+
+### Install shoebot
+```
+cd shoebot
+pip install -r requirements.txt
+python setup.py install
+```
+
+
+
 
 MacPorts does not have the python-rsvg package, so svg output won't work.
-
