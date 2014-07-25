@@ -45,7 +45,7 @@ Make a temporary directory to download all source files into, and then get the s
 ```
 mkdir ~/src
 cd ~/src
-git clone git@github.com:shoebot/shoebot.git
+git clone https://github.com/shoebot/shoebot.git
 ```
 
 ### Create virtualenv
