@@ -43,17 +43,32 @@ git clone git@github.com:shoebot/shoebot.git
 
 ### Create virtualenv
 ```
-mkvirtualenv --system-site-packages shoebot-env
+mkvirtualenv shoebot-env
 ````
 
 ### Install shoebot
 ```
-cd shoebot
-pip install -r requirements.txt
-python setup.py install
+install/setup_virtualenv.sh -c
+```
+
+### Test shoebot
+```
+sbot -w examples/demos/clock.bot
 ```
 
 
 
+### Using shoebot in future
+```
+# Activate your virtualenv
+workon shoebot-env
 
-MacPorts does not have the python-rsvg package, so svg output won't work.
+
+# Go to shoebot directory
+cd ~/src/shoebot
+
+# now use shoebot ..
+sbot -w examples/demos/clock.bot
+```
+
+
