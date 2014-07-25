@@ -12,22 +12,22 @@ You will need MacPorts (http://www.macports.org).
 
 ### Install dependencies
 ```
-sudo port selfupdate
+sudo port selfupdate &&
 
-sudo port install python27
+sudo port install python27 &&
 
-sudo port install py27-pip
-sudo port install py27-virtualenv
+sudo port install py27-pip &&
+sudo port install py27-virtualenv &&
 
-sudo port install cairo +quartz +no_x11
-sudo port install pango +quartz
+sudo port install cairo +quartz +no_x11 &&
+sudo port install pango +quartz &&
 sudo port install py27-pygtk +quartz +no_x11
 ```
 
 ### Set python 2.7  as the default python, pip and virtualenv
 ```
-sudo port select --set python python27
-sudo port select --set pip pip27
+sudo port select --set python python27 &&
+sudo port select --set pip pip27 &&
 sudo port select --set virtualenv virtualenv27
 ```
 
