@@ -35,9 +35,11 @@ sudo port select --set virtualenv virtualenv27
 ### Install virtualenvwrapper
 ```
 sudo port install virtualenvwrapper
+
+grep -q -F virtualenvwrapper.sh ~/.bash_profile || 
 echo source /opt/local/Library/Frameworks/Python.framework/Versions/Current/bin/virtualenvwrapper.sh >> ~/.bash_profile
 
-source /opt/local/Library/Frameworks/Python.framework/Versions/Current/bin/virtualenvwrapper.sh
+. ~/.bash_profile
 ```
 
 Make a temporary directory to download all source files into, and then get the source itself.
