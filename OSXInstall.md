@@ -55,6 +55,7 @@ mkvirtualenv shoebot-env
 
 ### Install shoebot
 ```
+cd shoebot
 install/setup_virtualenv.sh -c
 ```
 
