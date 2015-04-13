@@ -1,5 +1,8 @@
-The cmdline_reload branch implements experimental livecoding support.
+Livecoding has been enabled by default in shoebot, enable it from the 'Livecoding' menu in GEdit
 
+
+## Where is the code
+The 'Executor' lives in livecode.py
 
 ## IDE <--> Shoebot comms
 
@@ -66,3 +69,5 @@ Probably a lot of things !
 * Non 'dynamic' scripts - (scripts without a 'draw')
 These cause issues with the GUI anyway (bug #1) + a different graphics pipeline could help.
 
+## TODO
+In the future, we can either fix these issues, or switch to a project like 'pyhotreload' which fixes some issues, but does need a couple of things adding to support the shoebot style of livecoding.
