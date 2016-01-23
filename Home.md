@@ -1,3 +1,6 @@
+## Installation
+* [Mac OSX](https://github.com/shoebot/shoebot/wiki/MacOSX)
+
 ## Guides and notes
 * [Coding style](https://github.com/shoebot/shoebot/wiki/CodingStyle) suggestions
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
