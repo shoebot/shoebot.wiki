@@ -4,6 +4,7 @@
 ## Guides and notes
 * [Coding style](https://github.com/shoebot/shoebot/wiki/CodingStyle) suggestions
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
+* [Building the docs with Sphinx](https://github.com/shoebot/shoebot/wiki/BuildingDocs)
 
 ## Hacks and advanced tricks
 * Using Shoebot as a [Python module](https://github.com/shoebot/shoebot/wiki/PythonModule)
