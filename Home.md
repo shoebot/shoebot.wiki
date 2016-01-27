@@ -21,5 +21,4 @@
 ## Notes on future work
 
 * [Simplify the code!](https://github.com/shoebot/shoebot/wiki/Simplifying-the-code)
-* [Rebuilding the graphics API](https://github.com/shoebot/shoebot/wiki/Rebuilding-the-graphics-API)
   Some notes no rebuilding the graphics API.
