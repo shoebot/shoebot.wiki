@@ -21,3 +21,5 @@
 
 * [Simplify the code!](https://github.com/shoebot/shoebot/wiki/Simplifying-the-code)
   Some notes no rebuilding the graphics API.
+* [Speed up shoebot with CairoGL](https://github.com/shoebot/shoebot/wiki/Speed-up-with-CairoGL)
+  Cairo-GL could speed up shoebot, but needs work to make it available to users.
