@@ -2,7 +2,7 @@ Shoebot can also work inside any Python script. Here's a quick example of how to
 
 ```python
 import shoebot
-bot = shoebot.bot(outputfile="output.svg")
+bot = shoebot.create_bot(outputfile="output.svg")
 bot.size(640, 480)
 bot.rect(10, 10, 100, 100)
 bot.finish()
