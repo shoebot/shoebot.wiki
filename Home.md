@@ -1,6 +1,3 @@
-## Installation
-* [Mac OSX](https://github.com/shoebot/shoebot/wiki/MacOSX)
-
 ## Guides and notes
 * [Coding style](https://github.com/shoebot/shoebot/wiki/CodingStyle) suggestions
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
@@ -8,7 +5,6 @@
 ## Hacks and advanced tricks
 * Render SVG in in your django site [Shoebot Django](https://github.com/stuaxo/shoebot-django)
 * Build and hack on the [documentation](https://github.com/shoebot/shoebot/wiki/Sphinx)
-* Install notes for [Mac OSX](https://github.com/shoebot/shoebot/wiki/OSXInstall)
 * Using the [Shoebox](https://github.com/shoebot/shoebot/wiki/Shoebox) all-in-one Virtual Machine
 
 ## Help
