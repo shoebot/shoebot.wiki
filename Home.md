@@ -4,10 +4,8 @@
 ## Guides and notes
 * [Coding style](https://github.com/shoebot/shoebot/wiki/CodingStyle) suggestions
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
-* [Building the docs with Sphinx](https://github.com/shoebot/shoebot/wiki/BuildingDocs)
 
 ## Hacks and advanced tricks
-* Using Shoebot as a [Python module](https://github.com/shoebot/shoebot/wiki/PythonModule)
 * Render SVG in in your django site [Shoebot Django](https://github.com/stuaxo/shoebot-django)
 * Build and hack on the [documentation](https://github.com/shoebot/shoebot/wiki/Sphinx)
 * Install notes for [Mac OSX](https://github.com/shoebot/shoebot/wiki/OSXInstall)
