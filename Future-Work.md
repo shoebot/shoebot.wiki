@@ -1,1 +1,0 @@
-Ideas to improve Shoebot in future.
