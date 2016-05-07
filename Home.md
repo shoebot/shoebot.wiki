@@ -1,7 +1,7 @@
 ## Guides and notes
 
 * [Troubleshooting](https://github.com/shoebot/shoebot/wiki/Troubleshooting)
-* [Coding style](https://github.com/shoebot/shoebot/wiki/CodingStyle) suggestions
+* [Coding style](https://github.com/shoebot/shoebot/wiki/Coding-Style) suggestions
 * [Editing the docs](https://github.com/shoebot/shoebot/wiki/Sphinx)
 * [How you can help](https://github.com/shoebot/shoebot/wiki/Help) (you don't even need to code!)
 
