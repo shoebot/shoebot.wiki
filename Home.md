@@ -1,6 +1,5 @@
 ## Guides and notes
 
-* [Coding style](https://github.com/shoebot/shoebot/wiki/Coding-Style) suggestions
 * [How you can help](https://github.com/shoebot/shoebot/wiki/Help) (you don't even need to code!)
 
 ## Hacks and advanced tricks
