@@ -2,9 +2,6 @@
 
 * [How you can help](https://github.com/shoebot/shoebot/wiki/Help) (you don't even need to code!)
 
-## Hacks and advanced tricks
-* Render SVG in in your django site [Shoebot Django](https://github.com/stuaxo/shoebot-django)
-
 ## Notes on future work
 
 * [Simplify the code!](https://github.com/shoebot/shoebot/wiki/Simplifying-the-code)
