@@ -5,7 +5,6 @@
 
 ## Hacks and advanced tricks
 * Render SVG in in your django site [Shoebot Django](https://github.com/stuaxo/shoebot-django)
-* Using the [Shoebox](https://github.com/shoebot/shoebot/wiki/Shoebox) all-in-one Virtual Machine
 
 ## Notes on future work
 
